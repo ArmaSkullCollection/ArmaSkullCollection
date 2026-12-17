@@ -1,3 +1,16 @@
+12/16/26
+Impasse Total War
+* Fix - when unconscious, don't allow team switch into vehicles as they are being paradropped
+* Fix - slightly reduce the maximum number of each vehicle type allowed
+* Fix - recruiting an AI teammate on an aircraft carrier spawns him underwater
+* Fix - improve task to find briefcase (clear grass around it, move fixes to keep it above the floor, add it to zeus so player can fix it if needed)
+* Fix - when using carrier start, on death player respawns underwater
+* Fix - fix rare error in teammates setting orders to re-enter vehicle after exiting to revive teammates
+* Fix - fix rare error in populating zones when no units available
+* Fix - change wording for 'aggressive planes' as the yes/no were worded for 'less aggressive planes'
+* Fix - aircraft carrier start sometimes has the carrier touching the shore
+* Fix - don't allow tasks 'deliver supplies' or 'build FOB' at first zone if starting from aircraft carrier
+
 11/26/26
 Impasse Total War
 * Fix - when setting for no transports of a specific vehicle, could still have 'dual' class that would transport units
